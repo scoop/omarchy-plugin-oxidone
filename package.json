@@ -7,7 +7,7 @@
   "scripts": {
     "test": "bun test",
     "typecheck": "tsc --noEmit",
-    "audit": "fallow audit --fail-on-issues",
+    "audit": "fallow audit --fail-on-findings",
     "verify": "bun run format:check && bun run lint && bun run typecheck && bun run test && bun run audit",
     "fixture": "bun test/make-fixture.js",
     "lint": "eslint .",
