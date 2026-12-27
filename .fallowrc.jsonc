@@ -12,13 +12,15 @@
     // Turned off deliberately so their zero counts are an answer rather than the
     // silence of a detector that never ran.
     "boundary-violation": "off",
+    "boundary-coverage": "off",
+    "boundary-call-violation": "off",
     "policy-violation": "off",
   },
 
-  "duplicates": {
+  "duplication": {
     // src/today.js: parseToday and parseList share their bounds and entry checks
     // and differ only in the required field, which the comment between them says
     // out loud. Reviewed and kept parallel; the key expires if either side changes.
-    "ignoredClones": ["dup:6f87acd9:2"],
+    "ignoredClones": ["dup:3d3df1df22c93930:2"],
   },
 }
